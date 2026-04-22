@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "framework": null,
+  "rewrites": [
+    { "source": "/",               "destination": "/index.html" },
+    { "source": "/auth",           "destination": "/auth.html" },
+    { "source": "/dashboard",      "destination": "/dashboard.html" },
+    { "source": "/services",       "destination": "/services.html" },
+    { "source": "/deposit",        "destination": "/deposit.html" },
+    { "source": "/admin",          "destination": "/admin.html" },
+    { "source": "/view",           "destination": "/view.html" },
+    { "source": "/crypto-receipt", "destination": "/crypto-receipt.html" },
+    { "source": "/position-gen",   "destination": "/position-gen.html" },
+    { "source": "/support-center", "destination": "/support-center.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" },
+        { "key": "X-Content-Type-Options", "value": "nosniff" }
+      ]
+    }
+  ]
+}
